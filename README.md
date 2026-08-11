@@ -1,37 +1,38 @@
 # Marvin Kamp
 
-**Senior full-stack, ERP and integration engineer**  
+**Senior AI process automation, full-stack, ERP and integration engineer**  
 Germany · remote · German / English
 
-I translate complex business logic into systems that last. My background
-combines 25 years of owner-confirmed software development experience with 15
-years in steel-sector ERP: long-lived C#/.NET systems, SQL, B2B EDI, APIs,
-modern TypeScript products, data platforms and self-hosted operations.
+I turn difficult business processes and long-lived software into safe, inspectable automation. My background combines 25 years of owner-confirmed software-development experience with 15 years in steel-sector ERP: C#/.NET, SQL, B2B EDI, APIs, TypeScript products, data platforms, n8n and AI-assisted modernization pipelines.
 
 ## What I build
 
-- ERP and integration systems where business keys, states and exceptions matter
-- B2B EDI and API boundaries with validation, idempotency and reconciliation
-- incremental legacy modernization with characterization tests and rollback
-- full-stack TypeScript products, data workflows and auditable automation
-- technical documentation that connects contracts, examples and operations
+- AI-assisted process modernization with human gates, audit trails and rollback boundaries;
+- ERP and integration systems where business keys, states and exceptions matter;
+- B2B EDI and API boundaries with validation, idempotency and reconciliation;
+- incremental legacy modernization with characterization tests and controlled cutovers;
+- full-stack products, data workflows and operationally safe automation;
+- technical documentation that connects contracts, examples and operations.
 
-## Selected evidence
+## Executable public labs
 
-- [MK1 Engineering Labs](https://github.com/mk1-dev0/mk1-engineering-labs) — executable synthetic .NET labs for Legacy, EDI and webhook recovery
-- [MK1 Command](https://command.mk1.rocks) — owner-built auditable operations control plane
-- [CargoTrouper founder story](https://startupfever.de/cargotrouper/) — publicly documented co-founder and programming role
-- [RoamTale](https://www.roamtale.io) and [Persona Studio](https://www.mk1.rocks) — owner-built public full-stack products
-- [Technical portfolio](https://docs.mk1.rocks/en/) — case studies, articles, PDFs and explicit evidence boundaries
+- [AI Process Modernizer](https://github.com/mk1-dev0/ai-process-modernizer) — TypeScript, risk classification, human approval boundaries and replayable evidence;
+- [n8n Workflow Guard](https://github.com/mk1-dev0/n8n-workflow-guard) — Python static checks for workflow secrets, unauthenticated webhooks and missing recovery paths;
+- [OpenAPI Change Guard](https://github.com/mk1-dev0/openapi-change-guard) — dependency-free .NET compatibility gate for published API contracts;
+- [Marketplace Inbox Bridge](https://github.com/mk1-dev0/marketplace-inbox-bridge) — read-only IMAP classification and a deduplicated local action queue;
+- [MK1 Engineering Labs](https://github.com/mk1-dev0/mk1-engineering-labs) — .NET labs for legacy bridging, EDI validation and webhook recovery.
+
+## Owner-built systems
+
+- [MK1 Command](https://command.mk1.rocks) — auditable AI-company operations control plane;
+- [CargoTrouper founder story](https://startupfever.de/cargotrouper/) — publicly documented co-founder and programming role;
+- [RoamTale](https://www.roamtale.io) and [Persona Studio](https://www.mk1.rocks) — public full-stack products;
+- [Technical portfolio](https://docs.mk1.rocks/en/) — case studies, articles, PDFs and explicit evidence boundaries.
 
 ## Engineering rule
 
-> Process first. Contract second. Operations from day one.
+> Automate preparation aggressively. Keep consequential decisions explicit, reviewable and reversible.
 
-Every public work sample is labeled by provenance. Employer and customer
-details remain confidential; synthetic labs are never presented as client
-engagements.
+Every public work sample is labeled by provenance. Employer and customer details remain confidential; synthetic labs are never presented as client engagements.
 
-[Personal profile](https://marvin.mk1.rocks/en/) ·
-[Technical evidence](https://docs.mk1.rocks/en/) ·
-[Email](mailto:marvinkamp1988@gmail.com)
+[Personal profile](https://marvin.mk1.rocks/en/) · [Technical evidence](https://docs.mk1.rocks/en/) · [Email](mailto:marvinkamp1988@gmail.com)
