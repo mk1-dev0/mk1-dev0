@@ -19,7 +19,7 @@ I turn difficult business processes and long-lived software into safe, inspectab
 - [AI Process Modernizer](https://github.com/mk1-dev0/ai-process-modernizer) — TypeScript, risk classification, human approval boundaries and replayable evidence;
 - [n8n Workflow Guard](https://github.com/mk1-dev0/n8n-workflow-guard) — Python static checks for workflow secrets, unauthenticated webhooks and missing recovery paths;
 - [OpenAPI Change Guard](https://github.com/mk1-dev0/openapi-change-guard) — dependency-free .NET compatibility gate for published API contracts;
-- [Marketplace Inbox Bridge](https://github.com/mk1-dev0/marketplace-inbox-bridge) — read-only IMAP classification and a deduplicated local action queue;
+- [Marketplace Inbox Bridge](https://github.com/mk1-dev0/marketplace-inbox-bridge) — read-only IMAP/TLS classification, strict sender validation and a sanitized loopback-only inbox;
 - [MK1 Engineering Labs](https://github.com/mk1-dev0/mk1-engineering-labs) — .NET labs for legacy bridging, EDI validation and webhook recovery.
 
 ## Owner-built systems
@@ -27,7 +27,13 @@ I turn difficult business processes and long-lived software into safe, inspectab
 - [MK1 Command](https://command.mk1.rocks) — auditable AI-company operations control plane;
 - [CargoTrouper founder story](https://startupfever.de/cargotrouper/) — publicly documented co-founder and programming role;
 - [RoamTale](https://www.roamtale.io) and [Persona Studio](https://www.mk1.rocks) — public full-stack products;
+- [BetManager Pro case study](https://docs.mk1.rocks/en/references/betmanager-data-platform/) — sanitized evidence from an owner-built sports-data, odds and hedging platform;
 - [Technical portfolio](https://docs.mk1.rocks/en/) — case studies, articles, PDFs and explicit evidence boundaries.
+
+## Marketplace profiles
+
+- [Upwork](https://www.upwork.com/freelancers/~01df7fa816305ac0fa) — AI automation, ERP integration, API and full-stack delivery;
+- [Fiverr](https://www.fiverr.com/marvinkamp) — portfolio projects, technical documentation and software automation services.
 
 ## Public engineering routes
 
