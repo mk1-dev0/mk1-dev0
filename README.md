@@ -29,6 +29,17 @@ I turn difficult business processes and long-lived software into safe, inspectab
 - [RoamTale](https://www.roamtale.io) and [Persona Studio](https://www.mk1.rocks) — public full-stack products;
 - [Technical portfolio](https://docs.mk1.rocks/en/) — case studies, articles, PDFs and explicit evidence boundaries.
 
+## Public engineering routes
+
+- [Developer identity](https://marvin.mk1.rocks/en/) — bilingual profile, CV, vCard, downloadable PDFs and selected work;
+- [Reference hub](https://docs.mk1.rocks/en/) — evidence-aware case studies, articles, API documentation and engineering labs;
+- [AI automation](https://automation.mk1.rocks) — reliable workflow design, observability, human gates and recovery;
+- [ERP modernization](https://erp.mk1.rocks) — C#/.NET, steel-sector processes, EDI and incremental legacy integration;
+- [MK1 Command](https://command.mk1.rocks) — governed AI operations and process-control platform;
+- [Persona Studio](https://www.mk1.rocks) — AI persona, content-generation and publishing-planning product;
+- [Persona Studio application](https://studio.mk1.rocks) — self-hosted full-stack application surface;
+- [RoamTale](https://www.roamtale.io) — AI-assisted travel-content product and automation case study.
+
 ## Engineering rule
 
 > Automate preparation aggressively. Keep consequential decisions explicit, reviewable and reversible.
